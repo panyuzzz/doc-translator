@@ -1,0 +1,1 @@
+在本项目目录运行 streamlit run src/app.py
